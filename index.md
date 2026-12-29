@@ -6,7 +6,7 @@ title: TapLens Privacy Policy
 # TapLens Privacy Policy
 
 **Version covered:** 0.5.0 (version code 31) and later, until this page says otherwise
-**Last updated:** October 31, 2026
+**Last updated:** December 29, 2026
 
 This policy describes the TapLens Android app (`app.taplens`) from version 0.5.0 (version code 31). Earlier versions are described in [Earlier versions](#earlier-versions-04x).
 
@@ -28,7 +28,7 @@ TapLens is a system-overlay translator. You tap a floating button while using an
 ## Screen capture and recognized text
 
 - **Capture runs only while the translator is on.** You start the translator yourself and grant Android's screen-capture permission, and TapLens shows a persistent notification while it runs. When you stop the translator, capture stops.
-- **What starts a translation.** A translation starts when you tap the floating button or use a translation gesture. While translations are shown, TapLens also watches the captured frames on the device and, when the screen changes and then settles (for example after you scroll, or when a new message appears), translates the new screen so the overlay stays correct. In Live mode, scrolling in the underlying app also triggers this refresh after your finger lifts and scrolling pauses.
+- **What starts a translation.** A translation starts when you tap the floating button or use a translation gesture. In Snapshot, the translation stays as captured: TapLens does not translate again when the screen changes. Touching the page or tapping the button again clears it. In Live mode, scrolling in the underlying app starts a new translation after your finger lifts and scrolling pauses.
 - **Everything stays on the device.** TapLens passes the captured image to on-device text recognition: Google ML Kit for its supported scripts, or Tesseract with model files bundled in the app for other source languages. Translation uses ML Kit language packs downloaded to the device. TapLens does not upload the captured image, the recognized text or the translation, and does not save the captured image to storage.
 
 ## Live mode and the Accessibility service
